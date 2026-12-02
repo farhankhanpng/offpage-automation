@@ -240,3 +240,10 @@ Timestamp,Action,Status,Details
 2026-12-01 11:14:35,SYNC,SUCCESS,Synced 15 records to tab 'Outreach'
 2026-12-01 11:14:35,SYNC,SUCCESS,Synced 14 records to tab 'Dashboard'
 2026-12-01 11:14:35,DAILY_RUN,DEGRADED,rss feed: 3/4 ok; gdelt query: 1/4 ok; candidate page: 7/9 ok; mention check: 5/6 ok; backlink check: 0/2 ok
+2026-12-02 11:14:16,SYNC,SUCCESS,Synced 35 records to tab 'Opportunities'
+2026-12-02 11:14:16,SYNC,SUCCESS,Synced 12 records to tab 'Brand_Mentions'
+2026-12-02 11:14:17,SYNC,SUCCESS,Synced 17 records to tab 'Competitors'
+2026-12-02 11:14:18,SYNC,SUCCESS,Synced 2 records to tab 'Backlinks'
+2026-12-02 11:14:18,SYNC,SUCCESS,Synced 15 records to tab 'Outreach'
+2026-12-02 11:14:19,SYNC,SUCCESS,Synced 14 records to tab 'Dashboard'
+2026-12-02 11:14:19,DAILY_RUN,DEGRADED,rss feed: 3/4 ok; gdelt query: 0/4 ok; candidate page: 5/6 ok; mention check: 5/6 ok; backlink check: 0/2 ok
